@@ -2,7 +2,7 @@
 
 **Cybersecurity Professional — SOC Operations · Incident Response · Detection Engineering · Cloud Security · Security Automation**
 
-Cybersecurity professional with 10+ years of IT and security experience, focused on security operations, incident response, security monitoring, endpoint protection, vulnerability management, network security, and enterprise security. Building toward Cybersecurity Engineering, Tier 2/3 SOC, Detection Engineering, Cloud Security, and AI Cybersecurity Automation roles.
+Cybersecurity professional with 5+ years of IT and security experience, focused on security operations, incident response, security monitoring, endpoint protection, vulnerability management, network security, and enterprise security. Building toward Cybersecurity Engineering, Tier 2/3 SOC, Detection Engineering, Cloud Security, and AI Cybersecurity Automation roles.
 
 [![Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=flat-square)](https://www.comptia.org/certifications/security)
 [![CEH](https://img.shields.io/badge/CEH-Certified%20Ethical%20Hacker-blue?style=flat-square)](https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/)
