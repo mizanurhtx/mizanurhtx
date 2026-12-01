@@ -1,62 +1,63 @@
-# Mizanur Rahman
+# Hi, I'm Mizanur Rahman 👋
 
 **Cybersecurity Professional — SOC Operations · Incident Response · Detection Engineering · Cloud Security · Security Automation**
 
-## About
+Cybersecurity professional with 10+ years of IT and security experience, focused on security operations, incident response, security monitoring, endpoint protection, vulnerability management, network security, and enterprise security. Building toward Cybersecurity Engineering, Tier 2/3 SOC, Detection Engineering, Cloud Security, and AI Cybersecurity Automation roles.
 
-Cybersecurity professional with more than 10 years of IT and security experience,
-focused on security operations, incident response, security monitoring, endpoint
-protection, vulnerability management, network security, and enterprise security.
-Currently building toward Cybersecurity Engineering, Tier 2/3 SOC, Detection
-Engineering, Cloud Security, and AI Cybersecurity Automation roles.
+[![Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=flat-square)](https://www.comptia.org/certifications/security)
+[![CEH](https://img.shields.io/badge/CEH-Certified%20Ethical%20Hacker-blue?style=flat-square)](https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/)
+[![CCNA](https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=flat-square)](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/associate/ccna.html)
+[![Houston, TX](https://img.shields.io/badge/Location-Houston%2C%20TX-lightgrey?style=flat-square)](https://github.com/mizanurhtx)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mrahmanhtx-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mrahmanhtx)
 
-## Specialisations
+## 🔭 Featured Projects
 
-- **SOC Operations** — triage, investigation, containment, and recovery
+| Project | What it is |
+|---|---|
+| [SOC Operations and Incident Response Playbooks](https://github.com/mizanurhtx/SOC-Operations-and-Playbooks) | 12 detailed IR playbooks, severity & escalation matrices, templates, synthetic cases |
+| [SIEM Detection Engineering and Threat Hunting](https://github.com/mizanurhtx/SIEM-Detection-Engineering) | 15 validated Sigma rules, LogScale queries, 6 hunts, synthetic datasets |
+| [Incident Response and Digital Forensics Lab](https://github.com/mizanurhtx/Incident-Response-and-DFIR-Lab) | 8 investigation scenarios with synthetic evidence, timelines & reports |
+| [Python Security Automation](https://github.com/mizanurhtx/Python-Security-Automation) | 6 defensive Python tools — 53 tests passing, Ruff & Bandit clean |
+| [Azure and Entra ID Cloud Security Lab](https://github.com/mizanurhtx/Azure-Cloud-Security-Lab) | Landing zone, RBAC, MFA, Conditional Access, PIM, Terraform & Bicep |
+| [AI Cybersecurity and SOC Automation](https://github.com/mizanurhtx/AI-Cybersecurity-Automation) | AI-assisted SOC workflows with a human-in-the-loop — 38 tests passing |
+| [Cybersecurity Engineering Portfolio](https://github.com/mizanurhtx/Cybersecurity-Engineering-Portfolio) | Central index, roadmap, testing evidence & presentation for all six projects |
+
+Every project is documented with its architecture, sources, testing status, and honest limitations — what was verified, what is simulated, and what is still untested.
+
+## 🛡️ What I Do
+
+- **SOC Operations** — alert triage, investigation, containment, and recovery
 - **Incident Response & Digital Forensics** — structured response aligned to NIST SP 800-61 Rev. 3
 - **Detection Engineering** — Sigma rules, SIEM queries, threat hunting, MITRE ATT&CK mapping
 - **Endpoint Detection & Response** — CrowdStrike Falcon, Microsoft Defender
 - **Cloud & Identity Security** — Microsoft Azure, Microsoft Entra ID, Defender for Cloud
 - **Python Security Automation** — defensive tooling, tested and documented
-- **AI-Assisted SOC Automation** — human-in-the-loop alert analysis and reporting
+- **AI-Assisted SOC Automation** — alert analysis and reporting with human approval on every action
 
-## Featured Projects
+## 🧰 Technical Skills
 
-| Project | What it is |
-|---|---|
-| [SOC Operations and Incident Response Playbooks](https://github.com/mizanurhtx/SOC-Operations-and-Playbooks) | 12 detailed IR playbooks, templates, and synthetic cases |
-| [SIEM Detection Engineering and Threat Hunting](https://github.com/mizanurhtx/SIEM-Detection-Engineering) | Sigma rules, LogScale queries, hunts, synthetic test data |
-| [Incident Response and Digital Forensics Lab](https://github.com/mizanurhtx/Incident-Response-and-DFIR-Lab) | 8 investigation scenarios with synthetic evidence |
-| [Python Security Automation](https://github.com/mizanurhtx/Python-Security-Automation) | 6 defensive Python tools with tests and CI |
-| [Azure and Entra ID Cloud Security Lab](https://github.com/mizanurhtx/Azure-Cloud-Security-Lab) | Landing zone, identity security, IaC, policy |
-| [AI Cybersecurity and SOC Automation](https://github.com/mizanurhtx/AI-Cybersecurity-Automation) | AI-assisted SOC workflows with human approval |
-| [Cybersecurity Engineering Portfolio](https://github.com/mizanurhtx/Cybersecurity-Engineering-Portfolio) | Central index for all six projects |
+**Security operations:** SOC monitoring & triage, incident response, threat hunting, vulnerability management, evidence handling, MITRE ATT&CK
 
-> Repository links use `mizanurhtx` as a placeholder until the profile is published
-> under the real GitHub username.
-
-## Technical Skills
-
-**Security operations:** SOC monitoring & triage, incident response, threat hunting,
-vulnerability management, evidence handling, MITRE ATT&CK
-
-**Platforms & tools:** CrowdStrike Falcon, CrowdStrike LogScale / Next-Gen SIEM,
-Microsoft Defender, Microsoft Entra ID, Microsoft Azure, Microsoft Purview,
-Tenable, Proofpoint, Cisco Umbrella, Palo Alto Networks
+**Platforms & tools:** CrowdStrike Falcon, CrowdStrike LogScale / Next-Gen SIEM, Microsoft Defender, Microsoft Entra ID, Microsoft Azure, Microsoft Purview, Tenable, Proofpoint, Cisco Umbrella, Palo Alto Networks
 
 **Detection:** Sigma, SIEM query languages, log analysis, IOC handling
 
 **Development & automation:** Python, Git, GitHub Actions, PowerShell, Bash
 
-**Frameworks:** NIST CSF 2.0, NIST SP 800-61 Rev. 3, NIST SP 800-53 Rev. 5,
-CIS Controls v8.1, OWASP Top 10, Microsoft Cloud Security Benchmark
+**Frameworks:** NIST CSF 2.0, NIST SP 800-61 Rev. 3, NIST SP 800-53 Rev. 5, CIS Controls v8.1, OWASP Top 10, Microsoft Cloud Security Benchmark
 
-## Certifications
+## 📜 Certifications
 
-- CompTIA Security+
-- Certified Ethical Hacker (CEH)
-- Cisco Certified Network Associate (CCNA)
+- **CompTIA Security+**
+- **Certified Ethical Hacker (CEH)**
+- **Cisco Certified Network Associate (CCNA)**
 
-## Contact
+## 📊 GitHub Stats
 
-[Add LinkedIn / email]
+![Mizanur's GitHub stats](https://github-readme-stats.vercel.app/api?username=mizanurhtx&show_icons=true&theme=default&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mizanurhtx&layout=compact&hide_border=true)
+
+## 📫 Connect
+
+- **LinkedIn:** [linkedin.com/in/mrahmanhtx](https://www.linkedin.com/in/mrahmanhtx)
+- **Portfolio:** [Cybersecurity-Engineering-Portfolio](https://github.com/mizanurhtx/Cybersecurity-Engineering-Portfolio)
