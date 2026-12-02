@@ -1,8 +1,8 @@
-# Hi, I'm Mizanur Rahman
+# Hi, I'm Mizanur Rahman 👋
 
 **Cybersecurity Professional — SOC Operations · Incident Response · Detection Engineering · Cloud Security · Security Automation**
 
-Cybersecurity professional with IT and security experience, focused on security operations, incident response, security monitoring, endpoint protection, vulnerability management, network security, and enterprise security. Building toward Cybersecurity Engineering, Tier 2/3 SOC, Detection Engineering, Cloud Security, and AI Cybersecurity Automation roles.
+Cybersecurity professional with experience in security operations, endpoint protection, vulnerability management, and security investigations. Focused on SOC operations, incident response, detection engineering, cloud security, and AI-assisted security automation. Building and validating practical cybersecurity projects covering security monitoring, detection logic, defensive automation, and incident investigation.
 
 [![Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=flat-square)](https://www.comptia.org/certifications/security)
 [![CEH](https://img.shields.io/badge/CEH-Certified%20Ethical%20Hacker-blue?style=flat-square)](https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/)
@@ -37,21 +37,36 @@ Every project is documented with its architecture, sources, testing status, and 
 
 ## 🧰 Technical Skills
 
-**Security operations:** SOC monitoring & triage, incident response, threat hunting, vulnerability management, evidence handling, MITRE ATT&CK
+Experience levels: **Professional** = used in current or prior analyst roles. **Lab** = built and validated in the portfolio projects below. **Study** = referenced in project documentation, not hands-on experience.
 
-**Platforms & tools:** CrowdStrike Falcon, CrowdStrike LogScale / Next-Gen SIEM, Microsoft Defender, Microsoft Entra ID, Microsoft Azure, Microsoft Purview, Tenable, Proofpoint, Cisco Umbrella, Palo Alto Networks
+**Security Operations** — SOC monitoring and alert triage, incident response, threat hunting, evidence handling *(Professional; also practiced in 12 SOC playbooks)*
 
-**Detection:** Sigma, SIEM query languages, log analysis, IOC handling
+**Endpoint Security** — CrowdStrike Falcon, Microsoft Defender *(Professional)*
 
-**Development & automation:** Python, Git, GitHub Actions, PowerShell, Bash
+**SIEM and Detection Engineering** — Sigma rules, CrowdStrike LogScale queries, log analysis, IOC handling, MITRE ATT&CK mapping *(Lab — 15 validated Sigma rules, 6 hunts, synthetic datasets; LogScale queries are illustrative and were not run against a live tenant)*
 
-**Frameworks:** NIST CSF 2.0, NIST SP 800-61 Rev. 3, NIST SP 800-53 Rev. 5, CIS Controls v8.1, OWASP Top 10, Microsoft Cloud Security Benchmark
+**Incident Response and DFIR** — Structured response aligned to NIST SP 800-61 Rev. 3, forensic timelines, evidence analysis *(Professional; lab — 8 DFIR scenarios with synthetic evidence)*
+
+**Vulnerability Management** — Vulnerability assessment, prioritization, and remediation tracking *(Professional)*
+
+**Cloud Security** — Microsoft Azure, Microsoft Entra ID, Defender for Cloud *(Lab — landing zone, RBAC, Conditional Access, PIM; Terraform validated locally; Bicep authored but not executed; no live Azure deployment)*
+
+**Identity and Access Management** — Microsoft Entra ID, MFA, Conditional Access, Privileged Identity Management, RBAC *(Lab — see Cloud Security)*
+
+**Python and Security Automation** — Python, Git, GitHub Actions, PowerShell, Bash *(Lab — 6 defensive Python tools with 56 tests passing; Flask SOC dashboard with 14 tests passing)*
+
+**AI Cybersecurity** — AI-assisted alert analysis and reporting, with human approval on every action *(Lab — AI SOC automation, 38 tests passing, including prompt-injection resistance checks)*
+
+**Frameworks & standards:** NIST CSF 2.0, NIST SP 800-61 Rev. 3, NIST SP 800-53 Rev. 5, CIS Controls v8.1, OWASP Top 10, Microsoft Cloud Security Benchmark
+
+**Also referenced in project documentation (study only):** Tenable, Proofpoint, Cisco Umbrella, Palo Alto Networks
 
 ## 📜 Certifications
 
 - **CompTIA Security+**
 - **Certified Ethical Hacker (CEH)**
 - **Cisco Certified Network Associate (CCNA)**
+- **Google IT Support**
 
 ## 📊 GitHub Stats
 
