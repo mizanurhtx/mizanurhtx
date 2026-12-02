@@ -17,7 +17,7 @@ Cybersecurity professional with 10+ years of IT and security experience, focused
 | [SOC Operations and Incident Response Playbooks](https://github.com/mizanurhtx/SOC-Operations-and-Playbooks) | 12 detailed IR playbooks, severity & escalation matrices, templates, synthetic cases |
 | [SIEM Detection Engineering and Threat Hunting](https://github.com/mizanurhtx/SIEM-Detection-Engineering) | 15 validated Sigma rules, LogScale queries, 6 hunts, synthetic datasets |
 | [Incident Response and Digital Forensics Lab](https://github.com/mizanurhtx/Incident-Response-and-DFIR-Lab) | 8 investigation scenarios with synthetic evidence, timelines & reports |
-| [Python Security Automation](https://github.com/mizanurhtx/Python-Security-Automation) | 6 defensive Python tools — 53 tests passing, Ruff & Bandit clean |
+| [Python Security Automation](https://github.com/mizanurhtx/Python-Security-Automation) | 6 defensive Python tools — 56 tests passing, Ruff & Bandit clean |
 | [Azure and Entra ID Cloud Security Lab](https://github.com/mizanurhtx/Azure-Cloud-Security-Lab) | Landing zone, RBAC, MFA, Conditional Access, PIM, Terraform & Bicep |
 | [AI Cybersecurity and SOC Automation](https://github.com/mizanurhtx/AI-Cybersecurity-Automation) | AI-assisted SOC workflows with a human-in-the-loop — 38 tests passing |
 | [SOC Operations Dashboard](https://github.com/mizanurhtx/SOC-Operations-Dashboard) | Flask alert-queue dashboard — KPIs, filters, alert detail, 200 synthetic alerts, 14 tests passing |
@@ -59,7 +59,7 @@ Every project is documented with its architecture, sources, testing status, and 
 
 | Language | Share | |
 |---|---:|---|
-| Python | 91.0% | ████████████████████████████████████████████████████████████████████████████████████████████████████ |
+| Python | 91.0% | ███████████████████████████████████████████████████████████████████████████████████████████ |
 | PowerShell | 2.7% | ██ |
 | HTML | 2.4% | ██ |
 | HCL (Terraform) | 1.3% | █ |
@@ -68,7 +68,7 @@ Every project is documented with its architecture, sources, testing status, and 
 | Shell | 0.4% | ▌ |
 | Dockerfile | 0.2% | ▌ |
 
-9 public repositories · 7 projects · 200+ tests passing across the Python, AI, and dashboard projects.
+9 public repositories · 7 projects · 139 tests passing across the projects.
 
 ## 📫 Connect
 
