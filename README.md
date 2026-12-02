@@ -1,8 +1,8 @@
-# Hi, I'm Mizanur Rahman
+# Hi, I'm Mizanur Rahman 👋
 
 **Cybersecurity Professional — SOC Operations · Incident Response · Detection Engineering · Cloud Security · Security Automation**
 
-Cybersecurity professional with 5+ years of IT and security experience, focused on security operations, incident response, security monitoring, endpoint protection, vulnerability management, network security, and enterprise security. Building toward Cybersecurity Engineering, Tier 2/3 SOC, Detection Engineering, Cloud Security, and AI Cybersecurity Automation roles.
+Cybersecurity professional with 10+ years of IT and security experience, focused on security operations, incident response, security monitoring, endpoint protection, vulnerability management, network security, and enterprise security. Building toward Cybersecurity Engineering, Tier 2/3 SOC, Detection Engineering, Cloud Security, and AI Cybersecurity Automation roles.
 
 [![Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=flat-square)](https://www.comptia.org/certifications/security)
 [![CEH](https://img.shields.io/badge/CEH-Certified%20Ethical%20Hacker-blue?style=flat-square)](https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/)
@@ -55,8 +55,20 @@ Every project is documented with its architecture, sources, testing status, and 
 
 ## 📊 GitHub Stats
 
-![Mizanur's GitHub stats](https://github-readme-stats.vercel.app/api?username=mizanurhtx&show_icons=true&theme=default&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mizanurhtx&layout=compact&hide_border=true)
+**Top languages across my public repositories** (computed from GitHub, Dec 1, 2026):
+
+| Language | Share | |
+|---|---:|---|
+| Python | 91.0% | ████████████████████████████████████████████████████████████████████████████████████████████████████ |
+| PowerShell | 2.7% | ██ |
+| HTML | 2.4% | ██ |
+| HCL (Terraform) | 1.3% | █ |
+| CSS | 1.2% | █ |
+| Bicep | 0.7% | ▌ |
+| Shell | 0.4% | ▌ |
+| Dockerfile | 0.2% | ▌ |
+
+9 public repositories · 7 projects · 200+ tests passing across the Python, AI, and dashboard projects.
 
 ## 📫 Connect
 
