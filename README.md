@@ -1,4 +1,4 @@
-# Hi, I'm Mizanur Rahman
+# Hi, I'm Mizanur Rahman 👋
 
 **Cybersecurity Professional — SOC Operations · Incident Response · Detection Engineering · Cloud Security · Security Automation**
 
