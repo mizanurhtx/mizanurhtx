@@ -2,7 +2,7 @@
 
 **Cybersecurity Professional — SOC Operations · Incident Response · Detection Engineering · Cloud Security · Security Automation**
 
-Cybersecurity professional with 5+ years of IT and security experience, focused on security operations, incident response, security monitoring, endpoint protection, vulnerability management, network security, and enterprise security. Building toward Cybersecurity Engineering, Tier 2/3 SOC, Detection Engineering, Cloud Security, and AI Cybersecurity Automation roles.
+Cybersecurity professional with 10+ years of IT and security experience, focused on security operations, incident response, security monitoring, endpoint protection, vulnerability management, network security, and enterprise security. Building toward Cybersecurity Engineering, Tier 2/3 SOC, Detection Engineering, Cloud Security, and AI Cybersecurity Automation roles.
 
 [![Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=flat-square)](https://www.comptia.org/certifications/security)
 [![CEH](https://img.shields.io/badge/CEH-Certified%20Ethical%20Hacker-blue?style=flat-square)](https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/)
@@ -20,7 +20,8 @@ Cybersecurity professional with 5+ years of IT and security experience, focused 
 | [Python Security Automation](https://github.com/mizanurhtx/Python-Security-Automation) | 6 defensive Python tools — 53 tests passing, Ruff & Bandit clean |
 | [Azure and Entra ID Cloud Security Lab](https://github.com/mizanurhtx/Azure-Cloud-Security-Lab) | Landing zone, RBAC, MFA, Conditional Access, PIM, Terraform & Bicep |
 | [AI Cybersecurity and SOC Automation](https://github.com/mizanurhtx/AI-Cybersecurity-Automation) | AI-assisted SOC workflows with a human-in-the-loop — 38 tests passing |
-| [Cybersecurity Engineering Portfolio](https://github.com/mizanurhtx/Cybersecurity-Engineering-Portfolio) | Central index, roadmap, testing evidence & presentation for all six projects |
+| [SOC Operations Dashboard](https://github.com/mizanurhtx/SOC-Operations-Dashboard) | Flask alert-queue dashboard — KPIs, filters, alert detail, 200 synthetic alerts, 14 tests passing |
+| [Cybersecurity Engineering Portfolio](https://github.com/mizanurhtx/Cybersecurity-Engineering-Portfolio) | Central index, roadmap, testing evidence & presentation for all seven projects |
 
 Every project is documented with its architecture, sources, testing status, and honest limitations — what was verified, what is simulated, and what is still untested.
 
