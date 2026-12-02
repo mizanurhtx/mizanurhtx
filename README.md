@@ -1,4 +1,4 @@
-# Hi, I'm Mizanur Rahman
+# Hi, I'm Mizanur Rahman 👋
 
 **Cybersecurity Professional — SOC Operations · Incident Response · Detection Engineering · Cloud Security · Security Automation**
 
@@ -20,7 +20,7 @@ Cybersecurity professional with IT and security experience, focused on security 
 | [Python Security Automation](https://github.com/mizanurhtx/Python-Security-Automation) | 6 defensive Python tools — 56 tests passing, Ruff & Bandit clean |
 | [Azure and Entra ID Cloud Security Lab](https://github.com/mizanurhtx/Azure-Cloud-Security-Lab) | Landing zone, RBAC, MFA, Conditional Access, PIM, Terraform & Bicep |
 | [AI Cybersecurity and SOC Automation](https://github.com/mizanurhtx/AI-Cybersecurity-Automation) | AI-assisted SOC workflows with a human-in-the-loop — 38 tests passing |
-| [SOC Operations Dashboard](https://github.com/mizanurhtx/SOC-Operations-Dashboard) | Flask alert-queue dashboard — KPIs, filters, alert detail, 200 synthetic alerts, 14 tests passing |
+| [SOC Operations Dashboard](https://github.com/mizanurhtx/SOC-Operations-Dashboard) | Flask alert-queue dashboard — KPIs, filters, alert detail, 200 synthetic alerts, 14 tests passing<br><img src="https://raw.githubusercontent.com/mizanurhtx/SOC-Operations-Dashboard/main/docs/images/alert-queue.png" alt="SOC Operations Dashboard overview: KPIs, severity breakdown, and top MITRE ATT&CK techniques" width="600"> |
 | [Cybersecurity Engineering Portfolio](https://github.com/mizanurhtx/Cybersecurity-Engineering-Portfolio) | Central index, roadmap, testing evidence & presentation for all seven projects |
 
 Every project is documented with its architecture, sources, testing status, and honest limitations — what was verified, what is simulated, and what is still untested.
