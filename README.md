@@ -10,6 +10,7 @@ I focus on defensive security, investigation workflows, cloud identity controls,
 
 | Project | Engineering focus |
 | --- | --- |
+| [Enterprise SOC Automation & SOAR](https://github.com/mizanurhtx/Enterprise-SOC-Automation-SOAR) | Authenticated alert ingestion, incident correlation, risk scoring and analyst-controlled response simulation |
 | [SOC Operations Dashboard](https://github.com/mizanurhtx/SOC-Operations-Dashboard) | Flask and SQLite alert triage, filtering, investigation timelines, synthetic data |
 | [SIEM Detection Engineering](https://github.com/mizanurhtx/SIEM-Detection-Engineering) | Sigma rules, LogScale queries, threat hunting and detection validation |
 | [Python Security Automation](https://github.com/mizanurhtx/Python-Security-Automation) | IOC extraction, file integrity, hashing, log analysis and defensive reporting |
