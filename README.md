@@ -1,20 +1,26 @@
 # Mizanur Rahman
 
-**Cybersecurity | SOC operations, detection engineering, and incident response**
+**Security operations · Detection engineering · Incident response**
 
-Houston, TX · [LinkedIn](https://www.linkedin.com/in/mrahmanhtx)
+Houston, TX · [LinkedIn](https://www.linkedin.com/in/mrahmanhtx) · [Cybersecurity portfolio](https://github.com/mizanurhtx/Cybersecurity-Engineering-Portfolio)
 
-I build defensive security projects that follow an analyst's work from the initial alert through investigation, escalation, and documentation. My portfolio includes Python automation, Sigma detections, and Azure and Entra ID security design.
+I build defensive security labs around decisions an analyst has to make. What evidence is missing? Does a sign-in need escalation? Has a new event changed the case since the analyst reviewed it?
 
-## Featured projects
+## Featured investigation
 
-| Project | What to inspect |
+**[The Missing Alert](https://github.com/mizanurhtx/The-Missing-Alert)**
+
+Eleven failed logons should trigger a detection. The collector renames a field on the final record and the alert never appears. Replay the evidence, inspect the excluded record and test the mapping change against the same input. The lab includes a local dashboard, a command-line check and exportable reports.
+
+## More exercises
+
+| Project | Try it |
 |---|---|
-| [SOC automation](https://github.com/mizanurhtx/Enterprise-SOC-Automation-SOAR) | Trace a synthetic alert through validation, deduplication, case correlation, and an audited analyst decision. |
-| [SOC triage](https://github.com/mizanurhtx/SOC-Operations-Dashboard) | Filter a seeded Flask alert queue and inspect an alert timeline. |
-| [Detection engineering](https://github.com/mizanurhtx/SIEM-Detection-Engineering) | Review a Sigma rule against labeled authentication logs. |
-| [Incident response](https://github.com/mizanurhtx/Incident-Response-and-DFIR-Lab) | Build a timeline from synthetic evidence and compare it with a worked incident report. |
+| [SIEM detection engineering](https://github.com/mizanurhtx/SIEM-Detection-Engineering) | Compare a quiet authentication log with an 11-event threshold crossing. |
+| [SOC operations dashboard](https://github.com/mizanurhtx/SOC-Operations-Dashboard) | Filter 200 synthetic alerts and inspect the timeline for one affected host. |
+| [Incident response and DFIR](https://github.com/mizanurhtx/Incident-Response-and-DFIR-Lab) | Reconstruct a phishing timeline from 13 observations and compare it with the analyst report. |
+| [SOC automation and SOAR](https://github.com/mizanurhtx/Enterprise-SOC-Automation-SOAR) | Replay a duplicate alert and see how new evidence changes a pending decision. |
 
-[Explore all eight projects](https://github.com/mizanurhtx/Cybersecurity-Engineering-Portfolio)
+[Explore all nine projects and their test commands](https://github.com/mizanurhtx/Cybersecurity-Engineering-Portfolio#start-here)
 
 **Certifications** · CompTIA Security+ · Certified Ethical Hacker (CEH) · Cisco Certified Network Associate (CCNA)
